@@ -64,7 +64,7 @@ flowchart LR
 | 저장소 | 공개 범위 | 역할 |
 |--------|-----------|------|
 | [`library-backend`](https://github.com/project-ibooku/library-backend) | 공개 | 회원, 도서, 리뷰, 도서관 REST API 서버 |
-| [`library-android`](https://github.com/project-ibooku/library-android) | 비공개 (조직 구성원만 접근 가능) | I Book U Android 앱 |
+| [`library-android`](https://github.com/project-ibooku/library-android) | 공개 | I Book U Android 앱 |
 
 ---
 
